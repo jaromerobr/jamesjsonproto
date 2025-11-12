@@ -1,0 +1,27 @@
+{
+  "name": "james_json_proto",
+  "version": "1.0.0",
+  "description": "PE-1.3 semana 3, asignatura Middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "practicas",
+    "middleware",
+    "json",
+    "protobf"
+  ],
+  "author": "james romero",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "protobufjs": "^7.5.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
